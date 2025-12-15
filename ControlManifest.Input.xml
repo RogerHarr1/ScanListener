@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="Contoso.Scan" constructor="ScanListener" version="1.0.1" display-name-key="ScanListener_DisplayName" description-key="ScanListener_Description">
+    <property name="Enabled" display-name-key="Enabled" description-key="Enabled" of-type="TwoOptions" usage="input" default-value="true" />
+    <property name="AutoFocus" display-name-key="AutoFocus" description-key="AutoFocus" of-type="TwoOptions" usage="input" default-value="true" />
+    <property name="MaxLength" display-name-key="MaxLength" description-key="MaxLength" of-type="Whole.None" usage="input" default-value="256" />
+    <property name="ClearSignal" display-name-key="ClearSignal" description-key="ClearSignal" of-type="Whole.None" usage="input" default-value="0" />
+    <property name="sampleoutput" display-name-key="sampleoutput" description-key="sampleoutput" of-type="SingleLine.Text" usage="output" />
+    <property name="scancount" display-name-key="scancount" description-key="scancount" of-type="Whole.None" usage="output" />
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+  </control>
+</manifest>

@@ -1,0 +1,5 @@
+{
+  "controlManifest": "./ControlManifest.Input.xml",
+  "outDir": "./out/controls"
+}
+
